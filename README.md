@@ -1,5 +1,5 @@
-**madp1g** is a Codex pet. [Use the link to install](https://chatgpt.com/s/sharepet_6b3258777e4c8191bc0009f154387c00).
+[https://garipovroma.github.io/madp1g](https://garipovroma.github.io/madp1g)
 
-[![madp1g waves, runs, jumps and looks around. Click to adopt in ChatGPT.](docs/madp1g-hd.gif)](https://chatgpt.com/s/sharepet_6b3258777e4c8191bc0009f154387c00)
+[![madp1g waves, runs, jumps and looks around.](docs/madp1g-hd.gif)](https://garipovroma.github.io/madp1g)
 
 ![Asking madp1g to fit a line in Python, followed by a separately computed fit on 48 random samples](docs/fit-hd.gif)
