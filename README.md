@@ -1,3 +1,3 @@
-[**Adopt madp1g in ChatGPT ↗**](https://chatgpt.com/s/sharepet_6b3258777e4c8191bc0009f154387c00)
+[**Install madp1g in ChatGPT ↗**](https://chatgpt.com/s/sharepet_6b3258777e4c8191bc0009f154387c00) · This link is all you need.
 
-[![Open the link, sign in and adopt, then ask in chat “Select madp1g as my active pet.”](docs/install.png)](https://chatgpt.com/s/sharepet_6b3258777e4c8191bc0009f154387c00)
+[![madp1g waves, runs, jumps and looks around. Click to adopt in ChatGPT.](docs/demo.gif)](https://chatgpt.com/s/sharepet_6b3258777e4c8191bc0009f154387c00)
